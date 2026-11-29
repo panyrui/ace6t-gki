@@ -12,7 +12,7 @@
  
 <img src="https://readme-typing-svg.demolab.com?font=Meslo+Nerd+Font&size=32&duration=2800&pause=2000&color=A855F7&center=true&vCenter=true&width=940&lines=Welcome+to+Action+Build!;Build+Kernels+For+All+OnePlus+Devices;Your+Device,+Your+Rules!;%E6%9B%B4%E9%AB%98%E6%95%88+%E6%9B%B4%E5%85%A8%E9%9D%A2+%E6%9B%B4%E5%BF%AB%E9%80%9F+%E6%9B%B4%E7%A8%B3%E5%AE%9A+%E5%85%A8%E8%87%AA%E5%8A%A8%E5%8C%96">
  
-禁止宣传**没有任何修改**的`fork`仓库，详见[LICENSE](LICENSE)
+[LICENSE](LICENSE)
 <details>
 <summary><strong>点击查看如何fork项目</strong></summary>
 <p>
@@ -22,11 +22,7 @@
 <summary>请注意，如果你想使用其他分支管理器项目，请在fork时关闭“仅复制SukiSU-Nova分支”</summary>
 </details>
  
-<details>
-<summary><strong>点击查看如何同步fork后的项目到最新</strong></summary>
-<p>
-  <img src="https://github.com/Numbersf/Action-Build/blob/SukiSU-Nova/pic/syncfork.png" width="500"/>
-</p>
+
 <summary>请及时同步!某些更新可能会导致旧版失效报错!如果同步后依旧运行失败请删除并重新fork!完成以上步骤后仍有问题再反馈提交issue</summary>
 </details>
  
